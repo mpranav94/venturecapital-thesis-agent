@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local configuration and generated research data
+.env.*
+*.env
+!/.env.example
+.venv-*/
+.DS_Store
+/data/ev_intel_topics.csv
+/ev_intel_topics.csv
